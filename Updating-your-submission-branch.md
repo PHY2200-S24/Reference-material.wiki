@@ -2,9 +2,14 @@ As a general rule, you should avoid committing directly on your submission branc
 
 As a result, to update the `submission` branch we will be doing what is called a [fast-forward](https://git-scm.com/docs/git-merge#_fast_forward_merge) merge. A fast-forward merge will "copy" the commits from your main branch and apply them to the submission branch, but will only work if there aren't any extra commits on `submission`.
 
-This process is analogous to updating a feature branch from `main` before submitting a PR if you have ever worked with the feature branch git workflow before. 
+This process is analogous to updating a feature branch from `main` before submitting a PR if you have ever worked with the [feature branch git workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow) before. 
 
 ## Merge with VSCode (using the terminal)
+This is my recommended way, you have tighter control over how exactly the `submission` branch is updated.
+
+1. **Open the Repository in VSCode**  
+   Ensure your repository is opened in VSCode and that both the `main` and `submission` branches are present.
+1. **Open a terminal in VSCode**
 
 ![image](https://github.com/user-attachments/assets/f7eea562-3805-4ff2-8cad-165bb82ce699)
 
@@ -36,8 +41,8 @@ In VSCode using the UI there is not, to my knowledge, a way to ensure a fast-for
    - VSCode will attempt to merge `main` into `submission`. 
 
 6. **Verification**: To confirm the `submission` branch has been successfully updated, check the commit history:
-  - In the Source Control view, click the little clock icon (  
-  - Ensure that the latest commits in `submission` match those in `main`.If a successful fast-forward merge was completed, then there should be a linear commit log (in other words, you will not see a merge commit).
+  - In the Source Control view, click the little clock icon (Git: View history)
+  - Ensure that the latest commits in `submission` match those in `main`. If a successful fast-forward merge was completed, then there should be a linear commit log (in other words, you will not see a merge commit).
 
 Your log should look like this: 
 ![image](https://github.com/user-attachments/assets/3e873166-e942-4404-8d6c-fe40880f3f69)
@@ -50,9 +55,6 @@ Your log should look like this:
    - After the merge, go back to the **"..." menu** in the Source Control view.  
    - Select **Push** to upload the updated `submission` branch to the remote repository.
 
----
 
-## Notes:
-- **Fast-Forward Conflicts**: If the merge fails, it means the `submission` branch has additional commits. You will need to address this manually, likely by resetting the `submission` branch to match `main`. This may require additional instructions or help from your instructor.
 
 
