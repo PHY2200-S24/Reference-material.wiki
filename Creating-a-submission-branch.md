@@ -1,4 +1,4 @@
-The `submission` branch should be a branch off of main and mirror it. This branch will be used to submit your assignment and run the full test suite, including hidden tests, on GitHub. Below are step-by-step instructions for creating this branch using both the terminal and the VSCode UI. You should never commit directly onto `submission`. Instead, commit to `main` and then "copy" those commits over to `submission` using a fast-forward merge detailed in the page [[here |]].
+The `submission` branch should be a branch off of main and mirror it. This branch will be used to submit your assignment and run the full test suite, including hidden tests, on GitHub. Below are step-by-step instructions for creating this branch using both the terminal and the VSCode UI. You should never commit directly onto `submission`. Instead, commit to `main` and then "copy" those commits over to `submission` using a fast-forward merge detailed in the page [[here |Updating-a-submission-branch]].
 
 ## Create a Submission Branch (Using the Terminal)
 
@@ -8,9 +8,9 @@ The `submission` branch should be a branch off of main and mirror it. This branc
 2. **Open a Terminal in VSCode**  
    - Go to the top menu bar and select **View** > **Terminal**, or use the shortcut `Ctrl + ` (Windows/Linux) or `Cmd + ` (Mac).  
    - VSCode will open the terminal panel at the bottom of the screen.
-   - **If using Windows**, you will need to switch to **Git Bash**:  
-     - Click the dropdown menu in the terminal panel (top-right corner of the terminal window) and select **Git Bash**. If Git Bash is not listed, install [[Git for Windows](https://git-scm.com/downloads)](https://git-scm.com/downloads).  
-   - For **macOS and Linux**, the default terminal (`zsh` or `bash`) is typically fine.
+   - **If using Windows** you will have to change the terminal to **Git Bash**. Click the dropdown menu in the terminal panel (top-right corner of the terminal window) and select **Git Bash** (see image below).
+
+![image](https://github.com/user-attachments/assets/f7eea562-3805-4ff2-8cad-165bb82ce699)
 
 3. **Ensure the `main` Branch is Up-to-Date**  
    - Switch to the `main` branch:  
@@ -66,4 +66,4 @@ If you prefer not to use the terminal, you can create the `submission` branch us
   ```bash
   git log
   ```
-  The commit history should match exactly.
+  The commit history should match exactly, possible with extra commits on `main`.
