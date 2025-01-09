@@ -9,9 +9,31 @@ This is my recommended way, you have tighter control over how exactly the `submi
 
 1. **Open the Repository in VSCode**  
    Ensure your repository is opened in VSCode and that both the `main` and `submission` branches are present.
-1. **Open a terminal in VSCode**
+
+1. **Open a Terminal in VSCode**
+   - Go to the top menu bar and select **View** > **Terminal**, or use the shortcut `Ctrl + ` (Windows/Linux) or `Cmd + ` (Mac).  
+   - VSCode will open the terminal panel at the bottom of the screen.
+   - **If using Windows** you will have to change the terminal to **Git Bash**. Click the dropdown menu in the terminal panel (top-right corner of the terminal window) and select **Git Bash** (see image below).
 
 ![image](https://github.com/user-attachments/assets/f7eea562-3805-4ff2-8cad-165bb82ce699)
+
+3. **Switch to the `main` Branch**  
+   - In the terminal run `git checkout main`
+
+3. **Update the `main` Branch**  
+   - In the terminal run `git pull origin main` to fetch the latest changes from the remote repository.
+
+4. **Switch to the `submission` Branch**  
+   - In the terminal run `git checkout submission` to switch to the `submission` branch.
+
+5. **Start the Merge**  
+   - In the terminal run `git merge --ff-only main` to start the merge
+   - If successful, you will see a message confirming the branch was updated.
+   - If the merge fails, it means the submission branch has additional commits that prevent a fast-forward. In this case, let me know and we can sort it out fairly quickly together but I'll have to look at your local git log.
+
+6. **Push the Updated `submission` Branch**
+   - In the terminal run `git push origin submission` to push the updated submission branch to the remote repository. 
+
 
 ## Merge with VSCode (using UI)
 
