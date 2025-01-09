@@ -67,9 +67,11 @@ In VSCode using the UI there is not, to my knowledge, a way to ensure a fast-for
   - Ensure that the latest commits in `submission` match those in `main`. If a successful fast-forward merge was completed, then there should be a linear commit log (in other words, you will not see a merge commit).
 
 Your log should look like this: 
+
 ![image](https://github.com/user-attachments/assets/3e873166-e942-4404-8d6c-fe40880f3f69)
 
 **not** like this:
+
 ![image](https://github.com/user-attachments/assets/1d0d2bd9-7e1a-4402-904a-c776f2f6140a)
 
 
