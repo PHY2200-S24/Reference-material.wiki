@@ -6,7 +6,7 @@ The `submission` branch should be a branch off of main and mirror it. This branc
    Ensure your repository is opened in VSCode and contains the `main` branch.
 
 2. **Open a Terminal in VSCode**  
-   - Go to the top menu bar and select **View** > **Terminal**, or use the shortcut `Ctrl + ` (Windows/Linux) or `Cmd + ` (Mac).  
+   - Go to the top menu bar and select **View** > **Terminal**, or use the shortcut ``Ctrl + ` `` (Windows/Linux) or ``Cmd + ` `` (Mac).  
    - VSCode will open the terminal panel at the bottom of the screen.
    - **If using Windows** you will have to change the terminal to **Git Bash**. Click the dropdown menu in the terminal panel (top-right corner of the terminal window) and select **Git Bash** (see image below).
 
