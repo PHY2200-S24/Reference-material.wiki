@@ -18,3 +18,15 @@ or
 git merge --ff-only develop
 ```
 
+3. If you look at the log `git log` you should see all these new commits are on main.
+
+### Cleaning up commits
+
+1. Identify what commit we want to start rewriting from. This can be done using the hash, or the syntax `HEAD~2` which means "go two commits back from HEAD. Suppose our commit of intrest we can uniquely identify with the start of the hash `4f598b`
+
+2. Run an interactive rebase.
+```bash
+git rebase -i 4f598b
+```
+
+A text window will pop up that will look something like 
