@@ -29,4 +29,41 @@ git merge --ff-only develop
 git rebase -i 4f598b
 ```
 
-A text window will pop up that will look something like 
+A text window will pop up that will look something like: 
+```bash
+pick 3ccb16a Add project
+
+# Rebase 0255a18..3ccb16a onto 0255a18 (1 command)
+#
+# Commands:
+# p, pick <commit> = use commit
+# r, reword <commit> = use commit, but edit the commit message
+# e, edit <commit> = use commit, but stop for amending
+# s, squash <commit> = use commit, but meld into previous commit
+# f, fixup [-C | -c] <commit> = like "squash" but keep only the previous
+#                    commit's log message, unless -C is used, in which case
+#                    keep only this commit's message; -c is same as -C but
+#                    opens the editor
+# x, exec <command> = run command (the rest of the line) using shell
+# b, break = stop here (continue rebase later with 'git rebase --continue')
+# d, drop <commit> = remove commit
+# l, label <label> = label current HEAD with a name
+# t, reset <label> = reset HEAD to a label
+# m, merge [-C <commit> | -c <commit>] <label> [# <oneline>]
+# .       create a merge commit using the original merge commit's
+# .       message (or the oneline, if no original merge commit was
+# .       specified); use -c <commit> to reword the commit message
+#
+# These lines can be re-ordered; they are executed from top to bottom.
+#
+# If you remove a line here THAT COMMIT WILL BE LOST.
+#
+# However, if you remove everything, the rebase will be aborted.
+#
+```
+The top will list all commits from one above the starting commit you passed to the rebase command. The word to the left of the commit `pick` in this case indicates what you want to do with the commit.
+
+The options you should stick to for now are:
+1. `squash` which means combine this commit with the previous commit. You can chain many `squash`es together.
+2. `reword` which allows you to rewrite the commit message. This is implied by a `squash` as well.
+
