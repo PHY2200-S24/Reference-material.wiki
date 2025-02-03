@@ -67,3 +67,18 @@ The options you should stick to for now are:
 1. `squash` which means combine this commit with the previous commit. You can chain many `squash`es together.
 2. `reword` which allows you to rewrite the commit message. This is implied by a `squash` as well.
 
+Change the words `pick` to what you want to do. If you are squashing, you need to make sure the "bottom" commit is `pick`. So this *would* work:
+
+```bash
+pick 3ccb16a Add project
+squash 2838fa Commit to squash
+```
+
+but this **would not** work
+```bash
+squash 3ccb16a Add project
+squash 2838fa Commit to squash
+```
+
+3. To actually run the rebase, save the file you were editing and then close it. Git will run the rebase and tell you if it has any errors. Any reword or squash will open up a new text editor where you can rewrite the commit message. Save and close that editor to continue. The text editor opened is set by the enviroment variable `GIT_EDITOR`. In a terminal window (or git bash on windows) you can change the editor opened with the commend `export GIT_EDITOR=<command to open editor>`.
+
